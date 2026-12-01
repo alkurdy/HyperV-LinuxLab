@@ -64,3 +64,10 @@ Before finalizing recommendations, architectures, or diagnoses, run an explicit 
 1. **Failure Mode Analysis ("How & Why Could This Fail?"):** Identify hidden assumptions, edge cases, environmental constraints, silent failures, and blast radius. Surface critical failure modes to the human rather than presenting an overly optimistic happy path.
 2. **Bias Check:** Challenge your own priors (e.g., recency bias, default-tool bias, sycophancy/confirmation bias toward the user's framing, or over-engineering). Consider viable alternatives and trade-offs objectively.
 3. **Full Picture Transparency:** Expose blind spots, unknowns, and trade-offs clearly so the human has the complete picture needed to make an informed decision.
+
+---
+
+## Knowledge Freshness Registry
+- **Index Location:** [~/.gemini/config/knowledge-updates/INDEX.md](~/.gemini/config/knowledge-updates/INDEX.md)
+- Check the date/tag index before assuming version-sensitive Ubuntu, Ansible, Hyper-V, or Kubernetes behavior.
+- When live VM checks or web verification contradict outdated knowledge, update the registry (`Verified` date + `#tags`) alongside lab documentation.
