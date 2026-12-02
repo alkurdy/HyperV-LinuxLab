@@ -71,3 +71,10 @@ Before finalizing recommendations, architectures, or diagnoses, run an explicit 
 - **Index Location:** [~/.gemini/config/knowledge-updates/INDEX.md](~/.gemini/config/knowledge-updates/INDEX.md)
 - Check the date/tag index before assuming version-sensitive Ubuntu, Ansible, Hyper-V, or Kubernetes behavior.
 - When live VM checks or web verification contradict outdated knowledge, update the registry (`Verified` date + `#tags`) alongside lab documentation.
+
+---
+
+## Deterministic Verification & Delegation Gate
+- **Run Real Gates First**: After any PowerShell module, Profile JSON, or Cluster manifest edit, run `Invoke-Pester`, `Invoke-ScriptAnalyzer`, or `Test-LabCluster` before claiming completion.
+- **Clean-Context Verifier**: For non-trivial cmdlet changes (especially VHDX, switch, or snapshot paths), verify with a clean-context verifier subagent given only requirements + `git diff`.
+- **Verbatim Delegation**: When invoking subagents, pass exact constraints (golden image protection, prefix scoping, tool tier) verbatim.
